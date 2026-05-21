@@ -8,11 +8,11 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace Notas
+namespace Notas.Formulários
 {
-    public partial class Form1 : Form
+    public partial class FornecedorForm : Form
     {
-        public Form1()
+        public FornecedorForm()
         {
             InitializeComponent();
         }
